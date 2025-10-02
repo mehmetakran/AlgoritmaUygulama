@@ -1,0 +1,36 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ikiSayininKarsilastirmasi"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-01 10:55:17 &#214;&#214;"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTA6NDA6Mjcgw5bDljsyNzEz"/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTA6NTU6MTcgw5bDljsxOzI4MjY="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="s1, s2" type="Real" array="False" size=""/>
+            <output expression="&quot;Birinci Say&#305;y&#305; Giriniz : &quot;" newline="True"/>
+            <input variable="s1"/>
+            <output expression="&quot;&#304;kinci Say&#305;y&#305; Giriniz :&quot;" newline="True"/>
+            <input variable="s2"/>
+            <if expression="s1&gt;s2">
+                <then>
+                    <output expression="s1 &amp; &quot;say&#305;s&#305; &quot; &amp; s2 &amp; &quot; den/dan b&#252;y&#252;kt&#252;r&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="s1 == s2">
+                        <then>
+                            <output expression="s1 &amp; &quot;say&#305;s&#305; &quot; &amp; s2 &amp; &quot; ye e&#351;ittir&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="s1 &amp; &quot;say&#305;s&#305; &quot; &amp; s2 &amp; &quot;  den/dan k&#252;&#231;&#252;kt&#252;r&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

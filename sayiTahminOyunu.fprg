@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sayiTahminOyunu"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 04:41:01 &#214;S"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDM6MjY6MzUgw5ZTOzI1ODg="/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDQ6NDE6MDEgw5ZTOzE7MjY4Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sayi, rSayi, denemeSayisi" type="Integer" array="False" size=""/>
+            <assign variable="denemeSayisi" expression="0"/>
+            <assign variable="rSayi" expression="Random(100)+1"/>
+            <do expression="rSayi != sayi">
+                <output expression="&quot; Bir say&#305; giriniz : &quot;" newline="True"/>
+                <input variable="sayi"/>
+                <assign variable="denemeSayisi" expression="denemeSayisi+1"/>
+                <if expression="sayi == rSayi">
+                    <then>
+                        <output expression="&quot;Tebrikler ! &quot; &amp; denemeSayisi &amp; &quot; seferde bildiniz &quot; &amp; sayi" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="sayi &gt; rSayi">
+                            <then>
+                                <output expression="&quot;Azalt&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;Artt&#305;r&quot;" newline="True"/>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </do>
+        </body>
+    </function>
+</flowgorithm>

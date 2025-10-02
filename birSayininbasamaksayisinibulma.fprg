@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="birSayininbasamaksayisinibulma"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 02:13:30 &#214;S"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDE6NDg6NTAgw5ZTOzI1ODc="/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDI6MTM6MzAgw5ZTOzE7MjY4Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sayi, basamakSayisi" type="Integer" array="False" size=""/>
+            <assign variable="basamakSayisi" expression="0"/>
+            <output expression="&quot;L&#252;tfen say&#305;y&#305; giriniz : &quot;" newline="True"/>
+            <input variable="sayi"/>
+            <while expression="sayi!=0">
+                <assign variable="sayi" expression="sayi/10"/>
+                <assign variable="basamakSayisi" expression="basamakSayisi+1"/>
+            </while>
+            <output expression="&quot;Basamak Say&#305;s&#305; : &quot; &amp; basamakSayisi" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

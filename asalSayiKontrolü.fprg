@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="asalSayiKontrol&#252;"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 02:44:20 &#214;S"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDI6MTQ6MjQgw5ZTOzI1ODI="/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDI6NDQ6MjAgw5ZTOzI7MjY5MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sayi, toplam, i" type="Integer" array="False" size=""/>
+            <declare name="asalMi" type="Boolean" array="False" size=""/>
+            <assign variable="asalMi" expression="true"/>
+            <output expression="&quot;Bir say&#305; giriniz : &quot;" newline="True"/>
+            <input variable="sayi"/>
+            <if expression="sayi&gt;=2">
+                <then>
+                    <for variable="i" start="2" end="sayi-1" direction="inc" step="1">
+                        <if expression="sayi % i == 0">
+                            <then>
+                                <assign variable="asalMi" expression="false"/>
+                            </then>
+                            <else/>
+                        </if>
+                    </for>
+                    <if expression="asalMi == true">
+                        <then>
+                            <output expression="&quot;Asal&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Asal de&#287;il&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Asal say&#305;lar 2'den ba&#351;lar..&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="forD&#246;ng&#252;s&#252;&#199;iftSayilarToplami"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-01 12:12:47 &#214;S"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTE6Mzg6MjYgw5bDljsyNzIw"/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTI6MTI6NDcgw5ZTOzQ7MjY5Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, bitisDegeri, sonuc" type="Integer" array="False" size=""/>
+            <output expression="&quot; Biti&#351; De&#287;eri Giriniz : &quot;" newline="True"/>
+            <input variable="bitisDegeri"/>
+            <assign variable="sonuc" expression="0"/>
+            <for variable="i" start="1" end="bitisDegeri" direction="inc" step="1">
+                <if expression="i % 3 == 0">
+                    <then>
+                        <assign variable="sonuc" expression="sonuc + i"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+            <output expression="&quot;Sonuc  : &quot; &amp; sonuc" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="asalSayiKontrol&#252;2"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-02 03:26:20 &#214;S"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDM6MjA6MTMgw5ZTOzI1Nzg="/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDI7MDM6MjY6MjAgw5ZTOzE7MjY5MA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="sayi, i, pbtoplam" type="Integer" array="False" size=""/>
+            <output expression="&quot; Bir say&#305; giriniz &quot;" newline="True"/>
+            <input variable="sayi"/>
+            <assign variable="pbToplam" expression="0"/>
+            <if expression="sayi&lt;2">
+                <then/>
+                <else>
+                    <for variable="" start="" end="" direction="inc" step="1"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

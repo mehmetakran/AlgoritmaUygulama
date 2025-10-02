@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="dogumYiliBulma"/>
+        <attribute name="authors" value="HP"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2025-10-01 11:38:25 &#214;&#214;"/>
+        <attribute name="created" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTE6MjY6MDUgw5bDljsyNzE0"/>
+        <attribute name="edited" value="SFA7REVTS1RPUC0xNkk1TFA1OzIwMjUtMTAtMDE7MTE6Mzg6MjUgw5bDljsxOzI4Mjc="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="dogumYili, yas" type="Integer" array="False" size=""/>
+            <assign variable="dogumYili" expression="0"/>
+            <assign variable="yas" expression="0"/>
+            <output expression="&quot;Do&#287;um Y&#305;l&#305;n&#305;z&#305; Giriniz: &quot;" newline="True"/>
+            <input variable="dogumYili"/>
+            <assign variable="yas" expression="2025-dogumYili"/>
+            <output expression="&quot;Ya&#351;&#305;n&#305;z : &quot; &amp; yas" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
